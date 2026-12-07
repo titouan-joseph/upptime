@@ -8,7 +8,7 @@ sites:
   - name: NAS
     url: https://nas.cicorella.net
   - name: Dashy
-    url: https://dashy.cicorella.net/
+    url: https://dashy.cicorella.net
   - name: Linkwarden
     url: https://linkwarden.cicorella.net
   - name: Netbird
@@ -22,7 +22,7 @@ sites:
   - name: FestiRail - Auth
     url: https://auth.festirail.fr
   - name: FestiRail - Cloud
-    url: https://cloud.festirail.fr
+    url: https://cloud.festirail.fr/status.php
 
 assignees: # Users to assign downtime issues (optional)
   - titouan-joseph
