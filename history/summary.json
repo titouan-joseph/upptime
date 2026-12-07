@@ -245,18 +245,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/cloud.festirail.fr.ico",
     "slug": "festi-rail-cloud",
     "status": "down",
-    "uptime": "48.10%",
-    "uptimeDay": "48.10%",
-    "uptimeWeek": "48.10%",
-    "uptimeMonth": "48.10%",
-    "uptimeYear": "48.10%",
+    "uptime": "35.23%",
+    "uptimeDay": "35.23%",
+    "uptimeWeek": "35.23%",
+    "uptimeMonth": "35.23%",
+    "uptimeYear": "35.23%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-07": 0
+      "2026-12-07": 1
     }
   }
 ]
