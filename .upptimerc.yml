@@ -7,8 +7,22 @@ sites:
     url: https://www.google.com
   - name: NAS
     url: https://nas.cicorella.net
-  - name: neonlink
-    url: https://neonlink.strange.cicorella.net
+  - name: Dashy
+    url: https://dashy.cicorella.net/
+  - name: Linkwarden
+    url: https://linkwarden.cicorella.net
+  - name: Netbird
+    url: https://netbird.cicorella.net
+  - name: Vault
+    url: https://vaultwarden.cicorella.net
+  - name: SSO
+    url: https://zitadel.cicorella.net
+  - name: FestiRail - Mail
+    url: https://mail.festirail.fr
+  - name: FestiRail - Auth
+    url: https://auth.festirail.fr
+  - name: FestiRail - Cloud
+    url: https://cloud.festirail.fr
 
 assignees: # Users to assign downtime issues (optional)
   - titouan-joseph
