@@ -27,7 +27,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/nas.cicorella.net.ico",
     "slug": "nas",
     "status": "up",
-    "uptime": "78.57%",
+    "uptime": "78.58%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -238,9 +238,9 @@
     "url": "https://cloud.festirail.fr/status.php",
     "icon": "https://icons.duckduckgo.com/ip3/cloud.festirail.fr.ico",
     "slug": "festi-rail-cloud",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
@@ -249,6 +249,8 @@
     "timeWeek": 572,
     "timeMonth": 612,
     "timeYear": 612,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-28": 0
+    }
   }
 ]
